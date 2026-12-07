@@ -1,0 +1,13 @@
+[package]
+name = "ojichat"
+version = "1.0.0"
+edition = "2021"
+description = "おじさんが LINE やメールで送ってきそうな文を生成する"
+license = "MIT"
+authors = ["SimplyRin"]
+repository = "https://github.com/SimplyRin/ojichat-rs"
+rust-version = "1.85"
+
+[dependencies]
+rand = "0.9"
+regex = "1"
